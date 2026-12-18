@@ -1,6 +1,6 @@
 {
-    "version": "1.0.1",
-    "url": "https://github.com/rafaelinfo2022/pos-releases/releases/download/v1.0.0/SistemaPOS_1.0.1.zip",
-    "sha256": "4FF3FF5463EE74B70E1E499485AB6DC60A16D376720DA81AA401779BF6BE4C56",
-    "notas": "Primera versión de prueba del sistema con actualización automática."
-  }
+  "version": "1.6.0",
+  "url": "https://github.com/rafaelinfo2022/pos-releases/releases/download/v1.0.0/SistemaPOS_1.6.0.zip",
+  "sha256": "c71090415153d1ef96c7599ccc4ca33537d3626f473b580bae1aec7300ed2de0",
+  "notas": "Modo sin servidor para cajas en red: si se corta la conexión con el servidor, la caja sigue cobrando en efectivo con el catálogo guardado y sincroniza las ventas al volver la red."
+}
